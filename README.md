@@ -1,5 +1,7 @@
 # Pintando una Canción — Soy tu aire (replica study)
 
+**▶ Live site: <https://normanfxxkingrockwell.github.io/soy-tu-aire-reimagined/>**
+
 A one-to-one replica study of the 2009 Flash interactive experience _Soy tu aire_
 (Labuat / Herraiz Soto & Co.), rebuilt with modern browser technology.
 
@@ -65,6 +67,11 @@ _Soy tu aire_, the original song and artwork remain the property of their
 respective rights holders.
 
 ## Reference material and deployment
+
+The published site runs at
+<https://normanfxxkingrockwell.github.io/soy-tu-aire-reimagined/> — open it and
+the build starts in the browser, no install step. That URL is rebuilt from
+`dist/` on every push to `main`.
 
 The repository keeps the local study bundle under `.refs/` (original
 video/audio captures, extracted frames, comparison screenshots and the Pablo
