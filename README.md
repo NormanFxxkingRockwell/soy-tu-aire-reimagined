@@ -1,88 +1,16 @@
-# Pintando una Canción — Soy tu aire (replica study)
+# Labuat · Soy Tu Aire（2009）
 
-**▶ Live site: <https://normanfxxkingrockwell.github.io/soy-tu-aire-reimagined/>**
+[在线体验](https://normanfxxkingrockwell.github.io/soy-tu-aire-reimagined/)
 
-A one-to-one replica study of the 2009 Flash interactive experience _Soy tu aire_
-(Labuat / Herraiz Soto & Co.), rebuilt with modern browser technology.
+`main` 保存原版 Flash 存档。在线入口 `dist/index.html` 使用备份附带的自托管 Ruffle 0.8.0 加载原版 SWF。GitHub Pages 从 `main` 发布 `dist/`。
 
-The pointer steers the brush; the song timeline drives nib width, ink darkness,
-dryness, splatter, camera scroll and the semantic figures that surface along the
-stroke. A 244-second visual score mirrors the original recording
-(youtube.com/watch?v=hQvvxqI0DUM), and the recovered choreography storyboard
-(see Asset provenance) drives per-second pressure / velocity / climax curves and
-every figure cue.
+- `dist/original-site/` 保存原站文件。
+- `dist/player/` 包含 Ruffle、WASM 和许可证。
+- `original-domain-variants/` 和 `provenance.json` 保存历史版本与来源校验信息。
+- [复刻版](https://github.com/NormanFxxkingRockwell/soy-tu-aire-reimagined/tree/replica) 保存在 `replica` 分支。
 
-## Run locally
+本地可运行 `py 启动.py`，或运行 `python -m http.server 8000 --directory dist` 后打开 `http://localhost:8000/`。
 
-```powershell
-npx --yes http-server . -p 4173 -c-1
-```
+`README-先读我.txt` 保留备份随附的说明，其中的目录和入口文件名对应备份解压后的布局。
 
-Open `http://127.0.0.1:4173/dist/`. Space pauses, M mutes, the top-left
-scrubber seeks.
-
-## Architecture
-
-- `dist/main.js` — fixed-timestep engine (120 Hz sim, 60 Hz canvas stamps):
-  nib-angle brush model, quad-strip ribbon rendering, camera scroll, drop and
-  blackout interludes, seeded RNG, gesture recording + replay.
-- `dist/timeline.js` — section score transcribed from the original recording:
-  scroll, auto-wave, wetness, fade and mode per segment.
-- `dist/choreography.js` — generated (tools/convert.py) from the recovered
-  storyboard: 184 pressure/velocity/climax keyframes and 73 merged figure cues
-  in video time (song time + 4 s lead-in).
-- `dist/replay.js` — pure gesture recording/sampling helpers.
-- `dist/assets/` — sprites and textures (see provenance below).
-- `tests/` — timeline, choreography anchor and replay unit tests (`npm test`).
-
-### Brush model
-
-Pressure blends the storyboard keyframes with the live energy estimate; width
-follows `base × (0.22 + 1.46·pressure + 1.34·headPool + 0.42·climax) ×
-(1.24 − 0.88·speedNorm) × nibFactor`, with an EMA-smoothed width and a
-velocity-direction nib angle so the ribbon stays continuous. The ribbon is
-stamped as edge-sharing quad strips (wet underlay, body, offset dark core, dry
-highlight streaks, bristle splits) plus in-ink grain speckles.
-
-### Recording & replay
-
-Every simulation step records the gesture target at 120 Hz along with the noise
-seed and RNG seed; after the song ends, "repetir tu versión" replays the exact
-run (seeking invalidates the recording, like a cut tape).
-
-## Audio and rights notice
-
-The study build includes the original song recording so that visual timing can
-be evaluated against the source. The music, Labuat branding and recovered
-artwork remain the property of their respective rights holders; their inclusion
-here does not imply endorsement or a transfer of rights.
-
-## Asset provenance
-
-`dist/assets/` (creature sprites, ink-word textures, paper texture) and the
-choreography storyboard were recovered from Pablo Zárate's public homage build
-(lab.pablozarate.com/soy-tu-aire), which itself states it was rebuilt from
-archived material. They are included for non-commercial study and comparison.
-_Soy tu aire_, the original song and artwork remain the property of their
-respective rights holders.
-
-## Reference material and deployment
-
-The published site runs at
-<https://normanfxxkingrockwell.github.io/soy-tu-aire-reimagined/> — open it and
-the build starts in the browser, no install step. That URL is rebuilt from
-`dist/` on every push to `main`.
-
-The repository keeps the local study bundle under `.refs/` (original
-video/audio captures, extracted frames, comparison screenshots and the Pablo
-reference snapshot). GitHub Pages publishes only `dist/` as the website
-artifact, although `.refs/`, tests and documentation remain visible in the
-public source repository.
-
-Pushes to `main` deploy `dist/` through `.github/workflows/pages.yml`.
-
-## References
-
-- Original interaction recording: https://www.youtube.com/watch?v=hQvvxqI0DUM
-- Original team interview (Eye): https://www.eyemagazine.com/blog/post/musical-paintbrush
-- Reference homage by Pablo Zárate: https://pablozarate.com/painting-a-song
+原作品及素材权利归各权利人。

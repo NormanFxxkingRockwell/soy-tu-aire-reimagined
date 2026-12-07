@@ -1,0 +1,354 @@
+[
+  {
+    "file": "index.html",
+    "size": 5745,
+    "url": "https://web.archive.org/web/20110704201014id_/http://herraizsoto.com:80/works/2009/labuat/soytuaire/",
+    "original": "http://herraizsoto.com:80/works/2009/labuat/soytuaire/",
+    "sha256": "da08d112797fa0243825b20cf928ec90238d56b01fbe8f965b5352b9c22d3267",
+    "archive_sha1_b32": "I44IG74RFKLZV4MRMDVZQ6WULWYJ7HUK"
+  },
+  {
+    "file": "carga.js",
+    "size": 2044,
+    "url": "https://web.archive.org/web/20120818164252id_/http://herraizsoto.com/works/2009/labuat/soytuaire/carga.js",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/carga.js",
+    "sha256": "d02a743ba3eed19140609b8b6cf66ff406eef51beee2fd71153ae5d34f05e846",
+    "archive_sha1_b32": "PANFJYRPKNA5SWQ5QGDHSMU3PCDPYFH5"
+  },
+  {
+    "file": "gfx/fondo.jpg",
+    "size": 137181,
+    "url": "https://web.archive.org/web/20120818164310id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fondo.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fondo.jpg",
+    "sha256": "e86dbd9b42d2894b2bdcad4f18c2a368dcf4355d3d87bb5a15befb86eb1b0212",
+    "archive_sha1_b32": "FBFPYOQDKXSMYFBM2DZJ2GGRO47QVPTS"
+  },
+  {
+    "file": "gfx/fotos/acomodo.jpg",
+    "size": 2109,
+    "url": "https://web.archive.org/web/20120818164418id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/acomodo.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/acomodo.jpg",
+    "sha256": "1f619aba87a5ce89a59f643c9fc896dc382b83872c0f5faec6a5bf5ea1046112",
+    "archive_sha1_b32": "DPMALOXELHPK4ZQRWYGVRCOHD2KIWXP5"
+  },
+  {
+    "file": "gfx/fotos/chica.jpg",
+    "size": 2581,
+    "url": "https://web.archive.org/web/20120818164415id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/chica.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/chica.jpg",
+    "sha256": "be97d8d9a6ab64a2d1186bfc9307988172fecd1cd8cbbe6c08dc0a2dd5fd0dd2",
+    "archive_sha1_b32": "PSLSLSXSY4DQCCANL473ONXORM252MBY"
+  },
+  {
+    "file": "gfx/fotos/pez.jpg",
+    "size": 12080,
+    "url": "https://web.archive.org/web/20120818164416id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/pez.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/fotos/pez.jpg",
+    "sha256": "62bd71a61bff2c53143c20a4669dfde1a813f43158abb63732019455933d35d3",
+    "archive_sha1_b32": "E3JXMU4NYI2QMYXMPFTY3KEDNBTE6ZPA"
+  },
+  {
+    "file": "gfx/tintas/agua.jpg",
+    "size": 4602,
+    "url": "https://web.archive.org/web/20120818164421id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/agua.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/agua.jpg",
+    "sha256": "26565ca15f4d0deeb902c21c70721f2cba9f3bb4742fe20b4374c801302151a7",
+    "archive_sha1_b32": "66NZL64WRSWX2CUW7USIQA36NZ7XXAJ5"
+  },
+  {
+    "file": "gfx/tintas/aire.jpg",
+    "size": 4366,
+    "url": "https://web.archive.org/web/20120818164420id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/aire.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/aire.jpg",
+    "sha256": "24a84bd82a948ed4c443a4f95cfd9cbea838785a0e94240d3697f9af1390f7ca",
+    "archive_sha1_b32": "34WAGFHU2J235LS7ROYIHBVNJVZZJOJP"
+  },
+  {
+    "file": "gfx/tintas/atraganto.jpg",
+    "size": 5539,
+    "url": "https://web.archive.org/web/20120818164441id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/atraganto.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/atraganto.jpg",
+    "sha256": "a1703680d8a4a515818ee27920da7e06db0f2849d3779883fec9b4e64d697f9b",
+    "archive_sha1_b32": "XKPRTGKHZHWK4DUVFXQOGFZE5GHQED2O"
+  },
+  {
+    "file": "gfx/tintas/avisar.jpg",
+    "size": 4214,
+    "url": "https://web.archive.org/web/20120818164436id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/avisar.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/avisar.jpg",
+    "sha256": "4ec0c2fa6f2fa224344b481c22dd64766cc5c9b20b85338c40705dd3a4a31f95",
+    "archive_sha1_b32": "5TGAVZY4ODUR3A57AYROKJCCMNUTBGNA"
+  },
+  {
+    "file": "gfx/tintas/bebes.jpg",
+    "size": 4415,
+    "url": "https://web.archive.org/web/20120818164439id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/bebes.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/bebes.jpg",
+    "sha256": "0a693687be89bf9721546a6c407dca497f778132b640b383b7597b26a5180727",
+    "archive_sha1_b32": "O37D6ACO35VKM3MRFK6TJ6K2YTC3CRMT"
+  },
+  {
+    "file": "gfx/tintas/cera.jpg",
+    "size": 4573,
+    "url": "https://web.archive.org/web/20120818164426id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cera.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cera.jpg",
+    "sha256": "0071fa0ff54c9211846105087241c60571f5b5240e40e022e006fce66acbf83f",
+    "archive_sha1_b32": "FDUAXAV57UOZQ5SLM75HC46HI4VLWTXT"
+  },
+  {
+    "file": "gfx/tintas/construyo.jpg",
+    "size": 5356,
+    "url": "https://web.archive.org/web/20120818164454id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/construyo.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/construyo.jpg",
+    "sha256": "9bb3e59f06e5a882634fb109f802673de22569341915c901d58384a9812d6bac",
+    "archive_sha1_b32": "IY54BJDNBEIBJ5H56WBK2EKHYQUUBISS"
+  },
+  {
+    "file": "gfx/tintas/cosquillas.jpg",
+    "size": 4944,
+    "url": "https://web.archive.org/web/20120818164437id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cosquillas.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cosquillas.jpg",
+    "sha256": "ccc34dcf08f2d13394a853f2ac0e1d33efcbaf8efd7c814d634fc488716ce5c1",
+    "archive_sha1_b32": "ADJ54NX555WLW3NF3YDM4JFWSWUW7SFR"
+  },
+  {
+    "file": "gfx/tintas/cuelo.jpg",
+    "size": 4053,
+    "url": "https://web.archive.org/web/20120818164434id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cuelo.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/cuelo.jpg",
+    "sha256": "26b32fb554f21f3ea420eefe838405944b4d4f3b1c5a70373c87938fd71f4fd6",
+    "archive_sha1_b32": "BTBHFWXBD6WVMM7BV73A3K3YHFAR2MPE"
+  },
+  {
+    "file": "gfx/tintas/derretida.jpg",
+    "size": 5425,
+    "url": "https://web.archive.org/web/20120818164427id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/derretida.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/derretida.jpg",
+    "sha256": "d6e785621f906fe3aac34facb6782275a08aa8fc565f3d984f7034b3d6969589",
+    "archive_sha1_b32": "OAODZ4SYNSE3CAQ46KEE3I5QVIBNEYIW"
+  },
+  {
+    "file": "gfx/tintas/enaguas.jpg",
+    "size": 5122,
+    "url": "https://web.archive.org/web/20120818164446id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/enaguas.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/enaguas.jpg",
+    "sha256": "10e7fee1613d1dcd95d35998b95f834e581998384f7e9e7ac8b611a17a0c490c",
+    "archive_sha1_b32": "YAJJZVFWLJMDE7VQRHPJJ2F64I5EUOZE"
+  },
+  {
+    "file": "gfx/tintas/enredo.jpg",
+    "size": 4291,
+    "url": "https://web.archive.org/web/20120818164432id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/enredo.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/enredo.jpg",
+    "sha256": "0a5c4bf1c819c41196f529715858d4794894394f4a09fa2229e33c751cc6350b",
+    "archive_sha1_b32": "DFHYKCDFNBHVIXGFDAN7TRXMJGTOYLYQ"
+  },
+  {
+    "file": "gfx/tintas/fantasias.jpg",
+    "size": 5540,
+    "url": "https://web.archive.org/web/20120818164448id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/fantasias.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/fantasias.jpg",
+    "sha256": "c12d7345806d44fe8591260df58b23516b49ab01a1bc31eb416292af43b391d1",
+    "archive_sha1_b32": "3GSQ6AUQJZV5AWZSKLCKZXLHBDAHP2YH"
+  },
+  {
+    "file": "gfx/tintas/futuro.jpg",
+    "size": 4652,
+    "url": "https://web.archive.org/web/20120818164456id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/futuro.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/futuro.jpg",
+    "sha256": "da12452a2deb80a6a5a693579b8ff2e4a441985f96f599b96f97610e79ee0f8e",
+    "archive_sha1_b32": "LB47UYWA3VJNGTM3LMX2GJLCNF6EO2FG"
+  },
+  {
+    "file": "gfx/tintas/ganas.jpg",
+    "size": 4318,
+    "url": "https://web.archive.org/web/20120818164429id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/ganas.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/ganas.jpg",
+    "sha256": "192048888f0abf25810bf6cbd054a362dff38e560869300b42febaeb21927f2f",
+    "archive_sha1_b32": "YZ5TL5PFUYI7J7UP3VTSZW2PPREHDU52"
+  },
+  {
+    "file": "gfx/tintas/imposible.jpg",
+    "size": 5662,
+    "url": "https://web.archive.org/web/20120818164452id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/imposible.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/imposible.jpg",
+    "sha256": "266d6a3948b18c9984763a0f069733a8d59bed5c257cc7e03c84d7313838f2da",
+    "archive_sha1_b32": "WQLUYPEPYB3LPJUD72XAO5I7U4AP4VMX"
+  },
+  {
+    "file": "gfx/tintas/improvisado.jpg",
+    "size": 4691,
+    "url": "https://web.archive.org/web/20120818164458id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/improvisado.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/improvisado.jpg",
+    "sha256": "807e91e64618e4a315adaef038a37ff2babc38474628128d5b0f021baf2f1bea",
+    "archive_sha1_b32": "ZFFVB34I7MHR4UMRITSLCCCNOR7CTPZC"
+  },
+  {
+    "file": "gfx/tintas/memoria.jpg",
+    "size": 5234,
+    "url": "https://web.archive.org/web/20120818164450id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/memoria.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/memoria.jpg",
+    "sha256": "350f2db0e0e239a45dc9b715634bd97e71d1b5e2e890aaeda3b91af573cddf6a",
+    "archive_sha1_b32": "NDXGUFGCLYHGAB4S4DU3RD4TVFX7S3VD"
+  },
+  {
+    "file": "gfx/tintas/pequenitos.jpg",
+    "size": 5186,
+    "url": "https://web.archive.org/web/20120818164424id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/pequenitos.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/pequenitos.jpg",
+    "sha256": "1c1f9651d4268704e46c56d9155b5bc277901390f33b31011a6b4444cf7398f1",
+    "archive_sha1_b32": "FEKIVCKZSPEDE6MMTRPQUFET6RG5EHQI"
+  },
+  {
+    "file": "gfx/tintas/respiras.jpg",
+    "size": 5113,
+    "url": "https://web.archive.org/web/20120818164442id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/respiras.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/respiras.jpg",
+    "sha256": "22dc8d83c99654394e2a6dfea98ff07adb3a02bc2638e1729471b4ce0a94d2d4",
+    "archive_sha1_b32": "DEKUGA5TYWDQRJUE4NZCFPPUPZB3V5QL"
+  },
+  {
+    "file": "gfx/tintas/rias.jpg",
+    "size": 5030,
+    "url": "https://web.archive.org/web/20120818164431id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/rias.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/rias.jpg",
+    "sha256": "41cac2758f265f2aa47fe0f2b40ad471c7f4599e090bc6756142877ec9193da5",
+    "archive_sha1_b32": "SZ6PGLOZNYSNDSMA6FRMLGWNKDDXIID3"
+  },
+  {
+    "file": "gfx/tintas/surcos.jpg",
+    "size": 4648,
+    "url": "https://web.archive.org/web/20120818164423id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/surcos.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/surcos.jpg",
+    "sha256": "d8002b275646ef244dfa1cdcfd1c9e0d94eda83180ad719210695e55667f8f3e",
+    "archive_sha1_b32": "MYQFFHDAU4Q47SGOSH4IMUVV2BLSVZP3"
+  },
+  {
+    "file": "gfx/tintas/tinta2.jpg",
+    "size": 202684,
+    "url": "https://web.archive.org/web/20120818164410id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/tinta2.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/tinta2.jpg",
+    "sha256": "6a618200f7dd93226faa00f642a3cce163c6354830a38de493c317f2495143d3",
+    "archive_sha1_b32": "NIYN5BAULKYTP7W7JPA5J5HNU3XKKSJW"
+  },
+  {
+    "file": "gfx/tintas/tragas.jpg",
+    "size": 4630,
+    "url": "https://web.archive.org/web/20120818164444id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/tragas.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/tragas.jpg",
+    "sha256": "fa998d1d1ee7bcff3602b9023ea469146f4388100a2afc80cad33b8dcbb37574",
+    "archive_sha1_b32": "3PM6PYAPZYWQ6VU3JEOQ47OGVO5KV2KY"
+  },
+  {
+    "file": "gfx/tintas/unoyuno.jpg",
+    "size": 4041,
+    "url": "https://web.archive.org/web/20120818164459id_/http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/unoyuno.jpg",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/gfx/tintas/unoyuno.jpg",
+    "sha256": "46ee624c20915b0011aa9cb52a0317cd44c4cd3309328c9a2396c2bbb41cb529",
+    "archive_sha1_b32": "7EURDVXARY72COG5V46ESQUGLMLNQEOA"
+  },
+  {
+    "file": "labuat.swf",
+    "size": 353616,
+    "url": "https://web.archive.org/web/20120818164255id_/http://herraizsoto.com/works/2009/labuat/soytuaire/labuat.swf?vrs=200903021239",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/labuat.swf?vrs=200903021239",
+    "sha256": "64c4a624af209ad97cff10ece86138d3e4dc3f6fc50f7a3fe84d34c9c65bed21",
+    "archive_sha1_b32": "SEKYAOQDHQCXNIV3RNYROQLKBZXW42LK"
+  },
+  {
+    "file": "mp3/cascabeles.mp3",
+    "size": 245972,
+    "url": "https://web.archive.org/web/20120818164401id_/http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/cascabeles.mp3",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/cascabeles.mp3",
+    "sha256": "9efd9f591971e42fad7e619131395e68dd57482f1af02680efa733c710e3427c",
+    "archive_sha1_b32": "SOADYL323ZTVHD47BVATLA5KJ5AGVXLL"
+  },
+  {
+    "file": "mp3/instrumental.mp3",
+    "size": 245763,
+    "url": "https://web.archive.org/web/20120818164357id_/http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/instrumental.mp3",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/instrumental.mp3",
+    "sha256": "d5bf64d78191c6972b00c5aa72e3732249de411c8ffdb5f45c8c8405407b3fbd",
+    "archive_sha1_b32": "OJRZKOBTJTST7YCDAVZPHHV6DIZZL5QN"
+  },
+  {
+    "file": "mp3/mix.mp3",
+    "size": 3792878,
+    "url": "https://web.archive.org/web/20120818164341id_/http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/mix.mp3",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/mix.mp3",
+    "sha256": "c9331feb8a3160adf14a6fde0c46d23f2540dd38358c75a3cecb99cc3e073e71",
+    "archive_sha1_b32": "GBSHYNQ2YVFMZ7BDKD7T6HFNLU3V5XVD"
+  },
+  {
+    "file": "mp3/ritmo2.mp3",
+    "size": 459235,
+    "url": "https://web.archive.org/web/20120818164406id_/http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/ritmo2.mp3",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/ritmo2.mp3",
+    "sha256": "e9909a7b25afcd2e943c7de46b488b1cac9e21a397951e28549c4b8e44142a1c",
+    "archive_sha1_b32": "UQNIZMUNYBE4ZEFUXDFOE5LRC6GRMNYD"
+  },
+  {
+    "file": "mp3/voz.mp3",
+    "size": 245763,
+    "url": "https://web.archive.org/web/20120818164353id_/http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/voz.mp3",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/mp3/voz.mp3",
+    "sha256": "d41ea6a46407719eac98b611e4edfb07f0e6e073ce6233f40ad3e81c30d02adb",
+    "archive_sha1_b32": "B3UZE3LT7CCVHABPEQ5HKLBZBOJXQRDL"
+  },
+  {
+    "file": "noflash.html",
+    "size": 605,
+    "url": "https://web.archive.org/web/20140312020135id_/http://herraizsoto.com:80/works/2009/labuat/soytuaire/noflash.html",
+    "original": "http://herraizsoto.com:80/works/2009/labuat/soytuaire/noflash.html",
+    "sha256": "479ceb953ca90836fd4bfad127cfa6e316165dc8754f2c0da5a32c573dae69ef",
+    "archive_sha1_b32": "5PJ6LTXYMGWSNFBWC2GJIPPSGL2EX2NG"
+  },
+  {
+    "file": "setup.xml",
+    "size": 30353,
+    "url": "https://web.archive.org/web/20120818164303id_/http://herraizsoto.com/works/2009/labuat/soytuaire/setup.xml",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/setup.xml",
+    "sha256": "3950b5249abac8d6200154a0a886a2e07f3b97873a325ef68b12426c1953f57e",
+    "archive_sha1_b32": "5GZMOPHFWJGKZ6KYZZH7QASCKK6IHILM"
+  },
+  {
+    "file": "swf/animaciones.swf",
+    "size": 1325056,
+    "url": "https://web.archive.org/web/20120818164504id_/http://herraizsoto.com/works/2009/labuat/soytuaire/swf/animaciones.swf",
+    "original": "http://herraizsoto.com/works/2009/labuat/soytuaire/swf/animaciones.swf",
+    "sha256": "4affbd7956a87b11f7c889801b6b0ad740e6f62fdf6fe04dbcbe53ece8171653",
+    "archive_sha1_b32": "ZBCXXBNRGBUPLNMZLJW5D4OHKTSX7HLV"
+  },
+  {
+    "file": "original-domain-variants/original-domain-capture-2010.swf",
+    "size": 327028,
+    "url": "https://web.archive.org/web/20100829095240id_/http://soytuaire.labuat.com/labuat.swf?vrs=200901211041",
+    "original": "http://soytuaire.labuat.com/labuat.swf?vrs=200901211041",
+    "sha256": "70bce14e6e374ee9604dd72c3d41e1039955a22212af8d293fc4500e916aa3e7",
+    "archive_sha1_b32": "OI4UCW5YBSEWXBR56FYSXKCI5RZ77UOT"
+  },
+  {
+    "file": "original-domain-variants/original-domain-capture-2009.swf",
+    "size": 342521,
+    "url": "https://web.archive.org/web/20090629142110id_/http://soytuaire.labuat.com/labuat.swf?vrs=200903021239",
+    "original": "http://soytuaire.labuat.com/labuat.swf?vrs=200903021239",
+    "sha256": "d8428ba884b72650f0beb1efddf78b00c8521bf575d976bec3493d823db58092",
+    "archive_sha1_b32": "ZS3A32CNZDEPNZ5MPHQJJUCZZ5MAZ34G"
+  },
+  {
+    "file": "original-domain-variants/original-domain-setup-2009.xml",
+    "size": 31404,
+    "url": "https://web.archive.org/web/20090816092432id_/http://soytuaire.labuat.com:80/setup.xml",
+    "original": "http://soytuaire.labuat.com:80/setup.xml",
+    "sha256": "7b503270d2bf77b731d8ef5615fa481ebe0697a62a86521b99558aa24a91bda8",
+    "archive_sha1_b32": "LMRE5EOA4WKPENZYMWXUP3TVBPDWTPX5"
+  },
+  {
+    "file": "original-domain-variants/original-domain-style-2011.css",
+    "size": 169,
+    "url": "https://web.archive.org/web/20110624164501id_/http://soytuaire.labuat.com/style.css",
+    "original": "http://soytuaire.labuat.com/style.css",
+    "sha256": "e3e4bf4c754d9b9be28c77d5d6c6811d1a34887dc23922686e79484d432e988d",
+    "archive_sha1_b32": "GOU4YRZUGJDUCNT6KC2OCXA6W5YS5GWA"
+  }
+]

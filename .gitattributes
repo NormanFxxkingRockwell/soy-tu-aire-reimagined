@@ -1,0 +1,4 @@
+dist/original-site/** -text
+dist/player/** -text
+original-domain-variants/** -text
+provenance.json -text

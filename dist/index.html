@@ -1,60 +1,29 @@
 <!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#e0ddd7" />
-    <meta name="description" content="Pintando una Canción — réplica interactiva del estudio de 2009 Soy tu aire." />
-    <title>Pintando una Canción · Soy tu aire</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <main id="experience" aria-label="Pintando una Canción, experiencia interactiva">
-      <canvas id="paper" aria-hidden="true"></canvas>
-      <div id="bokeh" aria-hidden="true"></div>
-      <canvas id="ink" aria-label="lienzo de tinta que sigue el puntero"></canvas>
-      <div id="vignette" aria-hidden="true"></div>
-      <div id="blackout" aria-hidden="true"></div>
-      <canvas id="fx" aria-hidden="true"></canvas>
-
-      <header class="chrome chrome--top">
-        <span class="chrome__title">Pintando una Canción</span>
-        <div class="scrubber" id="scrubber" role="progressbar" aria-label="progreso de la canción" aria-valuemin="0" aria-valuemax="244" aria-valuenow="0">
-          <span class="scrubber__track"><span class="scrubber__fill" id="scrubberFill"></span></span>
-          <span class="scrubber__dot" id="scrubberDot"></span>
-        </div>
-      </header>
-
-      <span class="chrome chrome--logo" aria-label="Labuat">Labuat</span>
-      <span class="chrome chrome--credits" id="creditsButton" role="button" tabindex="0">Créditos</span>
-
-      <section class="intro" id="intro" aria-labelledby="playStart">
-        <button class="play" id="playStart" type="button">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>
-          <span>play</span>
-        </button>
-        <p class="intro__hint">mueve el ratón · tu gesto pinta la canción</p>
-      </section>
-
-      <div class="replay-badge" id="replayBadge" role="status">↺ repetir tu versión</div>
-      <p class="end-url" id="endUrl" aria-live="polite">soytuaire.labuat.com</p>
-
-      <div class="end-actions">
-        <button class="mini-button" id="endReplay" type="button" title="repetir tu versión">↺</button>
-        <button class="mini-button" id="endRestart" type="button" title="empezar de nuevo">↻</button>
-      </div>
-
-      <dialog id="aboutDialog" class="about">
-        <form method="dialog">
-          <button class="about__close" aria-label="cerrar">×</button>
-          <p class="about__kicker">CRÉDITOS</p>
-          <h2>Pintando una Canción</h2>
-          <p>这是对 2009 年 Herraiz Soto &amp; Co. 为 Labuat《Soy tu aire》制作的 Flash 互动作品的独立研究与一比一复刻。鼠标决定轨迹,歌曲时间线决定笔锋、墨色与图形。</p>
-          <p>本研究复刻使用《Soy tu aire》原曲音轨与原作视觉素材作为学习对照，相关音乐、品牌与美术权利归原权利人所有。空格键暂停/继续，M 键静音，点击进度条可跳转。</p>
-          <div class="about__meta"><span>Canvas 2D</span><span>Web Audio</span><span>Pointer Events</span></div>
-        </form>
-      </dialog>
-    </main>
-    <script type="module" src="./main.js"></script>
-  </body>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob:; media-src 'self' blob:; font-src 'self' data:; worker-src 'self' blob:; object-src 'none'; form-action 'none';">
+<title>Labuat · Soy Tu Aire (2009)</title>
+<style>html,body,#stage{height:100%;width:100%;margin:0;background:#fff}ruffle-player{display:block;width:100%;height:100%}#err{padding:12px;font:16px system-ui}</style>
+<body>
+<div id="stage"></div>
+<script src="player/ruffle.js"></script>
+<script>
+const stage = document.getElementById("stage");
+const player = window.RufflePlayer.newest().createPlayer();
+stage.appendChild(player);
+const base = new URL("./original-site/", location.href);
+player.ruffle().load({
+  url: new URL("labuat.swf", base).href, base: base.href,
+  autoplay: "on", unmuteOverlay: "visible", letterbox: "off",
+  scale: "noscale", allowScriptAccess: false, allowNetworking: "internal",
+  openUrlMode: "deny"
+}).catch((err) => {
+  const p = document.createElement("p");
+  p.id = "err";
+  p.textContent = "启动失败：" + err;
+  stage.prepend(p);
+});
+</script>
+</body>
 </html>
